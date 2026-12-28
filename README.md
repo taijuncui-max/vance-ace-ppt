@@ -4,6 +4,8 @@
 
 视觉默认「苹果发布会式」：柔和渐变底（非纯白）、全篇苹方-简、单一橙色只用于数据强调、图片一律圆角大图、大留白。
 
+> 作者：Gavin Van（[@taijuncui-max](https://github.com/taijuncui-max)）· MIT License · © 2026
+
 ## 安装
 
 把整个目录放进你的 Skill 目录（需保持 `SKILL.md` 在根）：
@@ -38,3 +40,9 @@ Agent 读到 `SKILL.md` 的 frontmatter（`name: vance-ace-ppt`）即会按需�
 - 给甲方 / 集团 / 品牌做方案提报、招商方案、合作计划
 - 给已有 pptx 做整页重设计（换底色、统一字体、数据强调、圆角图）
 - 把在线幻灯片换成可编辑本地 pptx 并逐页 QA
+
+## 作者与授权
+
+- 作者：Gavin Van（[@taijuncui-max](https://github.com/taijuncui-max)）
+- 版权：© 2026 taijuncui-max
+- 协议：[MIT](LICENSE) —— 可自由使用、修改、商用，保留版权声明即可
